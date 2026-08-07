@@ -3,6 +3,8 @@ import unittest
 import g4f.version
 from g4f.errors import VersionNotFoundError
 
+import utils.transport
+import utils.session
 DEFAULT_MESSAGES = [{"role": "user", "content": "Hello"}]
 
 
